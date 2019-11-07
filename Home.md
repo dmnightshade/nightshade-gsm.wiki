@@ -4,7 +4,7 @@ This is a project in early development. NGSM is a custom GSM incorporating game 
 
 #### Tech stack:
   * Firebase
-  * Python 3.8
+  * Python 3.8 + Kivy
   * Docker
 
 #### Games Supported At Release
