@@ -1,0 +1,1 @@
+Copyright 2019-2020 Darren M. Nightshade. All Rights Reserved.
